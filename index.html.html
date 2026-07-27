@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My School Website</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:LIGHTBLUE;
+        line-height:1.6;
+    }
+
+    header{
+        background:DARKGREY;
+        color:RED;
+        padding:20px;
+        text-align:center;
+    }
+
+    nav{
+        background:GREY;
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        padding:10px;
+    }
+
+    nav a{
+        color:BLUE;
+        text-decoration:none;
+        margin:10px;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        color:yellow;
+    }
+
+    .search-box{
+        text-align:center;
+        padding:15px;
+    }
+
+    .search-box input{
+        width:60%;
+        padding:10px;
+    }
+
+    section{
+        background:LIGHTGREY;
+        margin:15px;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 5px gray;
+    }
+
+    h2{
+        color:BLUE;
+        margin-bottom:10px;
+    }
+
+    .card-container{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:15px;
+    }
+
+    .card{
+      
+        padding:15px;
+        border-radius:8px;
+    }
+
+    footer{
+        background:LIGHTGREY;
+        color:white;
+        text-align:center;
+        padding:20px;
+    }
+
+    button{
+        background:DARKGRAY;
+        color:white;
+        padding:10px;
+        border:none;
+        cursor:pointer;
+        border-radius:5px;
+    }
+    background:LIGHTBLUE;
+    button:hover{
+        background:RED;
+    }
+
+    @media(max-width:10000px){
+        .search-box input{
+            width:90%;
+    }
+ 	.slider{
+    width:100%;
+    overflow:hidden;
+    position:relative;
+    }
+
+      .slides{
+    display:flex;
+    transition:transform 0.9s ease-in-out;
+    }
+
+       .slide{
+    min-width:100%;
+    flex-shrink:0;
+    padding:50px;
+    text-align:center;
+    background:LIGHTBLUE;
+    border-radius:10px;
+    }
+    .section-title{
+    text-align:center;
+    color:#003366;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.program-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px,1fr));
+    gap:20px;
+}
+
+.program-card{
+    background:#eef5ff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-top:5px solid #0055aa;
+}
+
+.program-card:hover{
+    transform:translateY(-8px);
+}
+
+.program-card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.program-card p{
+    color:#555555;
+    line-height:1.7;
+}
+.calendar-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.term-card{
+    background:#eef5ff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    border-left:6px solid #0055aa;
+    transition:0.3s;
+}
+
+.term-card:hover{
+    transform:translateY(-5px);
+}
+
+.term-card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.term-card p{
+    color:#555555;
+    line-height:1.6;
+}
+.mission{
+    background:url('mission.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.vision{
+    background:url('vision.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.values{
+    background: url('values.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.history{
+    background:url('history.jpg');
+    background-size:cover;
+    background-position:center;
+}
+ .apply-btn{
+    display:inline-block;
+    background:#0055aa;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.apply-btn:hover{
+    background:#003366;
+    transform:scale(1.05);
+}
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>KIAMBU NATIONAL POLYTECHNIC </h1>
+    <p>Motto: Excellence Through Education</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#calendar">Calendar</a>
+    <a href="#clubs">Clubs</a>
+    <a href="#news">News</a>
+    <a href="#parents">Parents</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="search-box">
+    <input type="text" id="searchInput"
+           placeholder="Search information...">
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+
+    <div class="slider">
+        <div class="slides" id="slides">
+
+            <div class="slide mission">
+                <h3>Mission</h3>
+                <p>Provide quality education and innovation.</p>
+            </div>
+
+            <div class="slide vision">
+                <h3>Vision</h3>
+                <p>Become a leading institution in academic excellence.</p>
+            </div>
+
+            <div class="slide value">
+                <h3>Values</h3>
+                <p>Integrity, Excellence, Accountability and Teamwork.</p>
+            </div>
+
+            <div class="slide history">
+                <h3>History</h3>
+                <p>Edit this history section later.</p>
+            </div>
+
+        </div>
+   
+</section>
+
+<section>
+    <h2>Administration & Staff</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <h3>245</h3>
+            <p> LECTURES </p>
+        </div>
+
+        <div class="card">
+            <h3>91</h3>
+            <p>COURSES</p>
+        </div>
+
+        <div class="card">
+            <h3>200</h3>
+            <p> CLASS ROOM </p>
+        </div>
+
+        <div class="card">
+            <h3> 9000 </h3>
+            <p> STUDENT </p>
+        </div>
+
+        <div class="card">
+            <h3> 400 </h3>
+            <p> NONE TEACHING STAFFS </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Accreditation & Certifications</h2>
+    <p>
+	<li>Diploma</li>
+	<li>Certificate</li>
+	<li>Artisan </li>
+	<li>Level 6 </li>
+	<li>Level 5 </li>
+	<li>Level 4 </li> 
+    </p>
+</section>
+
+<section id="programs">
+    <h2 class="section-title">Programs & Curriculum</h2>
+
+    <div class="program-grid">
+
+        <div class="program-card">
+            <h3>🧪 Applied Sciences</h3>
+            <p>
+                Analytical Chemistry, Applied Biology,
+                Applied Statistics, Medical Laboratory
+                Technology, Agriculture and Extension,
+                and Environmental Science.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>🏗 Building & Civil Engineering</h3>
+            <p>
+                Civil Engineering, Architecture,
+                Building Technology, Quantity Surveying,
+                and Masonry.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>⚡ Electrical & Electronics Engineering</h3>
+            <p>
+                Power, Telecommunications,
+                and Instrumentation & Control Options.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>⚙ Mechanical, Automotive & Mechatronics</h3>
+            <p>
+                Automotive Engineering,
+                Mechanical Engineering,
+                and Industrial Mechatronics.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>💻 ICT & Computer Studies</h3>
+            <p>
+                Computer Science,
+                Network and System Administration,
+                ICT, and ICDL Certification.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>📊 Business & Social Studies</h3>
+            <p>
+                Business Management,
+                Human Resource Management,
+                Supply Chain Management,
+                Sales & Marketing,
+                Banking & Finance,
+                and Social Work.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>🍽 Hospitality, Fashion & Cosmetology</h3>
+            <p>
+                Food and Beverage,
+                Housekeeping & Accommodation Management,
+                Catering, and Fashion Design.
+            </p>
+        </div>
+
+        <div class="program-card">
+            <h3>🥖 Baking Technology</h3>
+            <p>
+                Diplomas and Certificates in
+                Baking Technology and
+                Nutrition & Dietetics.
+            </p>
+        </div>
+
+    </div>
+</section>
+<section id="admissions">
+    <h2>Admissions</h2>
+    <p>Requirements: KCSE Certificate</p>
+    <p>Application Deadline: Edit Later</p>
+    <p>Fees Structure: Edit Later</p>
+
+<a href="registration.html" class="apply-btn">
+    Apply Now
+</a>
+<section id="calendar">
+    <h2 class="section-title">Academic Calendar</h2>
+
+    <div class="calendar-grid">
+
+        <div class="term-card">
+            <h3>📘 Term 1</h3>
+            <p><strong>Duration:</strong> January - March</p>
+            <p>Regular classes, orientation of new students, and continuous assessments.</p>
+        </div>
+
+        <div class="term-card">
+            <h3>📗 Term 2</h3>
+            <p><strong>Duration:</strong> May - July</p>
+            <p>Coursework, practical sessions, co-curricular activities, and examinations.</p>
+        </div>
+
+        <div class="term-card">
+            <h3>📕 Term 3</h3>
+            <p><strong>Duration:</strong> September - November</p>
+            <p>Final assessments, projects, industrial attachment, and graduation activities.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="clubs">
+    <h2>Clubs & Activities</h2>
+    <div class="card-container">
+        <div class="card">Football Club</div>
+	<div class="card">Basketball Club</div>
+	<div class="card">Athletics </div>
+        <div class="card">Drama Club</div>
+        <div class="card">Coding Club</div>
+        <div class="card">Music Club</div>
+    </div>
+</section>
+
+<section id="news">
+    <h2>Events & News</h2>
+    <p>Latest announcements go here.</p>
+</section>
+
+<section id="parents">
+    <h2>Parent Resources</h2>
+    <ul>
+        <li>Newsletters</li>
+        <li>Communication Channels</li>
+        <li>Guidelines</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Online Services</h2>
+    <ul>
+        <li>Student Portal</li>
+        <li>Parent Portal</li>
+        <li>Staff Portal</li>
+        <li>Fee Payment</li>
+        <li>Attendance Tracking</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Policies & Guidelines</h2>
+    <ul>
+        <li>Code of Conduct</li>
+        <li>Privacy Policy</li>
+        <li>Safety Measures</li>
+        <li>Data Protection Policy</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+    <p>Phone: 020 3522550 | +254 727 807713 | +254 734 207663</p>
+    <p>Email: principal@kiambupoly.ac.ke</p>
+    <p>Address: P.O. Box 414 - 00900, Kiambu, Kenya</p>
+    <p><strong>Address:</strong> Kiambu National Polytechnic, Kiambu</p>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Kiambu National Polytechnic&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="300">
+    </iframe>
+</section>
+
+<footer>
+    <p>&copy; 2026 Your School Name</p>
+    <p>Website updated regularly.</p>
+</footer>
+
+<script>
+
+<a href="registration.html" class="apply-btn">
+    Apply Now
+</a>}
+
+document.getElementById("searchInput")
+.addEventListener("keyup", function(){
+
+    let input = this.value.toLowerCase();
+    let sections = document.querySelectorAll("section");
+
+    sections.forEach(section=>{
+        let text = section.innerText.toLowerCase();
+
+        if(text.includes(input)){
+            section.style.display="block";
+        }else{
+            section.style.display="none";
+        }
+    });
+
+});
+
+</script>
+
+<script>
+let currentSlide = 0;
+const slides = document.getElementById("slides");
+const totalSlides = document.querySelectorAll(".slide").length;
+
+function autoSlide(){
+    currentSlide++;
+
+    if(currentSlide >= totalSlides){
+        currentSlide = 0;
+    }
+
+    slides.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+}
+
+setInterval(autoSlide, 3000);
+</script>
+</body>
+</html>
